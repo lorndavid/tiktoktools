@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+*.log
+.vscode/settings.json
+node_modules/
+.vercel/
